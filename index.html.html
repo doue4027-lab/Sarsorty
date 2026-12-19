@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#170d26">
+<title>SARSORTYYY 🌎❤️</title>
+<style>
+:root{--bg:#170d26;--pink:#ff6fae;--rose:#ffb6d2;--cream:#fff2f7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 20% 10%,#542449 0,transparent 38%),radial-gradient(ellipse at 90% 80%,#302052 0,transparent 42%),linear-gradient(145deg,#130b20,#24102e 55%,#160d27);overflow-x:hidden}
+button,input{font:inherit}
+button{cursor:pointer}
+.stars,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;color:#ffe3f0;opacity:.65;animation:twinkle 2.5s infinite ease-in-out}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.2)}}
+.float-heart{position:absolute;bottom:-50px;animation:rise linear forwards;opacity:.8}
+@keyframes rise{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+main{position:relative;z-index:1;width:min(760px,100%);margin:auto;padding:24px 16px 64px}
+.gate{min-height:100svh;display:grid;place-items:center;text-align:center;padding:24px}
+.gate-card,.letter-card{width:min(100%,650px);border:1px solid #ffffff24;background:#ffffff0d;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:28px;box-shadow:0 20px 70px #0005}
+.gate-card{padding:34px 22px}
+.logo{font-size:clamp(2.1rem,9vw,4rem);font-weight:900;letter-spacing:1px;color:#ffd5e6;text-shadow:0 0 28px #ff65a8aa;margin:4px 0 8px}
+.subtitle{color:#ffd0e3;margin:0 0 24px}
+.lock{font-size:2.3rem;margin-bottom:8px}
+.pass{width:100%;max-width:320px;border:1px solid #ffffff35;background:#160d24;color:white;border-radius:15px;padding:15px;text-align:center;outline:none;letter-spacing:5px}
+.pass:focus{border-color:var(--pink);box-shadow:0 0 0 3px #ff6fae22}
+.primary,.secondary{border:0;border-radius:15px;padding:13px 22px;font-weight:800}
+.primary{margin-top:14px;background:linear-gradient(135deg,#ff8fbd,#ff5f9f);color:#351329;box-shadow:0 8px 25px #ff5f9f44}
+.secondary{background:#ffffff13;color:#ffe6f0;border:1px solid #ffffff2c}
+.error{height:22px;color:#ff9dbd;font-size:.9rem;margin:9px 0 0}
+.hidden{display:none!important}
+header{text-align:center;padding:22px 0 12px}
+header .logo{font-size:clamp(2rem,8vw,3.4rem)}
+.eyebrow{color:#ffb9d5;letter-spacing:2px;font-size:.85rem}
+h1{font-size:clamp(1.5rem,6vw,2.4rem);margin:8px 0;color:#ffe4ef}
+.intro{color:#ffd0e2;line-height:1.9}
+.controls{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px 0 24px}
+.letter-card{padding:clamp(20px,5vw,38px);line-height:2.15;font-size:clamp(1rem,3.6vw,1.13rem);white-space:pre-wrap;color:#fff1f7}
+.letter-card .salute{text-align:center;font-size:1.5rem;color:#ffb4d1;font-weight:900;margin-bottom:18px}
+.letter-card p{margin:0 0 18px}
+.end{font-size:1.35rem;text-align:center;color:#ffb8d3;font-weight:900;margin-top:24px}
+.music-note{font-size:.88rem;color:#eac5d7;text-align:center;line-height:1.8;margin:12px auto;max-width:560px}
+.file-label{display:inline-flex;align-items:center;gap:8px}
+input[type=file]{display:none}
+footer{text-align:center;color:#dcaec5;font-size:.85rem;padding:25px 8px}
+@media(max-width:420px){main{padding-inline:12px}.gate-card{padding:30px 18px}.letter-card{border-radius:22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="stars" id="stars"></div><div class="hearts" id="hearts"></div>
+<section class="gate" id="gate">
+  <div class="gate-card">
+    <div class="lock">🔐</div>
+    <div class="logo">SARSORTYYY 🌎❤️</div>
+    <p class="subtitle">فيه مفاجأة صغيرة معمولة مخصوص ليكي يا سرسورتي 🎂</p>
+    <p>اكتبي كلمة السر عشان تفتحي المفاجأة ❤️</p>
+    <form id="loginForm">
+      <input class="pass" id="password" type="password" placeholder="كلمة السر" autocomplete="off" aria-label="كلمة السر">
+      <br><button class="primary" type="submit">افتحي المفاجأة 💗</button>
+      <div class="error" id="error" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+<main id="site" class="hidden">
+  <header>
+    <div class="eyebrow">A LITTLE WORLD MADE FOR YOU</div>
+    <div class="logo">SARSORTYYY 🌎❤️</div>
+    <h1>كل سنة وانتي طيبة يا سرسورتي 🎂</h1>
+    <p class="intro">النهارده يوم مميز… عشان اتولدت فيه أحلى حتة في الدنيا ❤️</p>
+  </header>
+  <div class="controls">
+    <button class="secondary" id="musicToggle" type="button">▶️ تشغيل الموسيقى</button>
+    <label class="secondary file-label" for="musicFile">🎵 اختاري الأغنية</label>
+    <input id="musicFile" type="file" accept="audio/*">
+  </div>
+  <p class="music-note">اختاري ملف أغنية «عشت معاك حكايات» لتامر عاشور من جهازك، وبعدها اضغطي تشغيل. لازم يكون ملف الصوت متاح عندك؛ الموقع مش بيضمّن نسخة من الأغنية.</p>
+  <audio id="audio" preload="none" loop></audio>
+  <article class="letter-card">
+    <div class="salute">إلى سرسورتييييي ❤️❤️</div>
+    <p>سرسورتييييييي❤️❤️
+حياتي وروحي كلها قلبي ونصي التاني كبرت سنه😂❤️
+حابب اقولك كل سنه وانت طيبه يا حته مني وكل سنه واحنا سوا ومع بعض ونكبر سوا ونفضل مع بعض دايما لحد ما يجمعنا ربنا سوا ان شاء الله كل سنه وانتي طيبه يا نور عيني دخلتي لحياتي عملتلها معني يا سرسورتي والله يعني بجد والله ما هقدر اوصك بكلام لانك متتوصفيش بجد بس انتي احلي حد دخل حياتي بجد انا كنت قبلك اي وبعدك لي دايما معاكي بكون مبسوط وناسي الدنيا وما فيها والله😂❤️
+دايما معاكي بنسي نفسي ويا سلام لو زعلانه مني بحس ان الدنيا كلها واقفه قصادي ازاي سرسورتي تزعل مني دا انا اسيب الدنيا كلها وافضي لسرسورتي حياتي 
+والله يا سارة كلام من قلبي بحب كل لحظه بعيشها معاكي كل كول كل شات كل حاجه كل ثانيه معاكي كلمة بعشقك دي قليلة لحبي ليكي بجد دايما بدعيلك في صلاتي في كل صلاه بصليها بدعي ليكي دايما شاغله تفكيري في كل لحظه بجد انا مش عارف اوصفلك حبي ليكي بكلمات لاني بجد بحبك موووووت يا سرسورتي وياااه بقي لو غيبتي عنيي😂😂❤️
+دانا بقعد مستنيكييي كتير وبتوحشيني اوي اوي بتوحشيني كتييير😂
+بجد يا سارة انا بحس معاكي بحاجه مش طبيعيه دا انا الي مش بيفرقلي زعل حد ولا بيهمني مين يفضل معايا ومين لا يالهوي لا بجد انا معمولي عمل😂❤️
+انا مش بطيق اشوفك زعلانه من اي حاجه دانا اهد الدنيا كلها ولا اشوفك زعلانه 
+بجد نفسي تبقي ليا ليا انا بس انا بحس معاكي اني بقي ليا معني في الدنيا والله انتي الي مصبراني علي كل حاجه بحب اكلمك وبحب افضفضلك وبحب احكيلك كل حاجه عني وبحبك تحكيلي عن يومك ولما بتبقي تعبانه ببقي علي اعصابي والله بكون نفسي اخدك بالحضن وابوسك واحضك جامد اوي واطبطب عليكي بحبك اوي يا سارة حب محبتوش لحد قبل كدا انا ماما كانت بتقولي انت معندكش مشاعر وكنت خلاص هصدقها فعلا بس شوفتك وحبيتك اكتشفت اني لا عندي مشاعر كتييييير اوي غيره وحب وكتييير اوي بحب ضحكتك وبحب صوتك وبحب كل حاجه فيكي يا رب تفضلي معايا علطول وعشان خاطري متسبنيش ابدا يا سارة لاني بجد مش هرجع ادم دا لو سبتيني كل سنه وانتي معايا وكل سنه واحنا بنكبر سوا لحد ما نكون لبعض ان شاء الله يارب تفضلي جنبي كل سنه ومتبعديش عني العمر كله انتي حياتي وعمري الجاي كله معاكي بنسي نفسيييي خالص والله بجد ما هعرف اوصف حبي ليكي يا حياتي بكلام😂😂❤️
+بس بجد يا سارة اول مره قلبي دق بحب حد كان انتي ومستعد اعمل اي حاجه في الدنيا عشان تفضلي جنبي ومخسركيش ابدا ابدا ويارب متزعليش مني ابدا لاني مش بحبك تزعلي مني خالص بفضل متضايق وزعلان والله بحبك يا سارة بحبك زي مانتي بحبك وبموووت فيكي ي نن عيني ويا قلبي
+وبس 😂❤️
+كل سنه وانتي طيبه يا عيوني ويا قلبي ويا عمري ويا حياتي ويا حته مني بحبك يا عيوني بحبك اوي اوي اوي اوي اوي قد البحر وسمكاته😂❤️ وقد الدنيا كلها❤️❤️</p>
+    <div class="end">بحبك يا سرسورتي ❤️🌎</div>
+  </article>
+  <footer>اتعملت بكل الحب ❤️</footer>
+</main>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<46;i++){const s=document.createElement('span');s.className='star';s.textContent=Math.random()>.5?'✦':'·';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.fontSize=(8+Math.random()*17)+'px';s.style.animationDelay=(Math.random()*3)+'s';stars.appendChild(s)}
+function heart(){const h=document.createElement('span');h.className='float-heart';h.textContent=['❤','♡','💗','✦'][Math.floor(Math.random()*4)];h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*22)+'px';h.style.animationDuration=(7+Math.random()*7)+'s';document.getElementById('hearts').appendChild(h);setTimeout(()=>h.remove(),15000)}
+setInterval(heart,850);
+document.getElementById('loginForm').addEventListener('submit',e=>{e.preventDefault();if(document.getElementById('password').value==='LOVE'){document.getElementById('gate').classList.add('hidden');document.getElementById('site').classList.remove('hidden');window.scrollTo(0,0)}else{document.getElementById('error').textContent='كلمة السر مش صح، جربي تاني ❤️'}});
+const audio=document.getElementById('audio'),toggle=document.getElementById('musicToggle'),file=document.getElementById('musicFile');
+file.addEventListener('change',()=>{if(file.files&&file.files[0]){audio.src=URL.createObjectURL(file.files[0]);audio.load();toggle.textContent='▶️ تشغيل الموسيقى'}});
+toggle.addEventListener('click',async()=>{if(!audio.src){file.click();return}if(audio.paused){try{await audio.play();toggle.textContent='⏸️ إيقاف الموسيقى'}catch(e){toggle.textContent='▶️ تشغيل الموسيقى'}}else{audio.pause();toggle.textContent='▶️ تشغيل الموسيقى'}});
+audio.addEventListener('ended',()=>toggle.textContent='▶️ تشغيل الموسيقى');
+</script>
+</body>
+</html>
